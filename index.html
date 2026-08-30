@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    
+       
+    
+    
+    
+        ```
+        <!-- Navbar -->
+        <header class="navbar">
+            <div class="logo">
+                Quick<span>Serve</span>
+            </div>
+    
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="login.html" class="login-btn">Login</a>
+            </nav>
+        </header>
+    
+    
+        <!-- Hero Section -->
+        <section class="hero">
+    
+            <div class="hero-content">
+                <h1>Find Trusted Local Services</h1>
+    
+                <p>
+                    Book reliable professionals for your everyday needs.
+                    Fast, simple and convenient.
+                </p>
+    
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search service e.g. Plumber...">
+    
+                    <button onclick="searchServices()">
+                        Search
+                    </button>
+                </div>
+            </div>
+    
+        </section>
+    
+    
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+    
+            <div class="section-heading">
+                <h2>Popular Services</h2>
+    
+                <p>
+                    Choose a service and book a trusted professional.
+                </p>
+            </div>
+    
+    
+            <!-- Category Buttons -->
+            <div class="categories">
+    
+                <button onclick="filterServices('all')">
+                    All
+                </button>
+    
+                <button onclick="filterServices('Electrician')">
+                    Electrician
+                </button>
+    
+                <button onclick="filterServices('Plumber')">
+                    Plumber
+                </button>
+    
+                <button onclick="filterServices('AC Repair')">
+                    AC Repair
+                </button>
+    
+                <button onclick="filterServices('Cleaning')">
+                    Cleaning
+                </button>
+    
+                <button onclick="filterServices('Painting')">
+                    Painting
+                </button>
+    
+                <button onclick="filterServices('Mechanic')">
+                    Mechanic
+                </button>
+    
+            </div>
+    
+    
+            <!-- Provider Cards -->
+            <div class="providers-container" id="providerContainer">
+    
+    
+                <!-- Provider 1 -->
+                <div class="provider-card" data-service="Electrician">
+    
+                    <div class="provider-image">
+                        ⚡
+                    </div>
+    
+                    <div class="provider-info">
+    
+                        <h3>Ahmed Electrician</h3>
+    
+                        <p class="service">
+                            Electrician
+                        </p>
+    
+                        <p>
+                            📍 Karachi
+                        </p>
+    
+                        <p>
+                            Experience: 7 Years
+                        </p>
+    
+                        <div class="rating">
+                            ⭐ 4.8
+                        </div>
+    
+                        <div class="price">
+                            Rs. 1500 / Visit
+                        </div>
+    
+                        <a href="provider.html" class="profile-btn">
+                            View Profile
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <!-- Provider 2 -->
+                <div class="provider-card" data-service="Plumber">
+    
+                    <div class="provider-image plumber">
+                        🔧
+                    </div>
+    
+                    <div class="provider-info">
+    
+                        <h3>Ali Plumber</h3>
+    
+                        <p class="service">
+                            Plumber
+                        </p>
+    
+                        <p>
+                            📍 Karachi
+                        </p>
+    
+                        <p>
+                            Experience: 5 Years
+                        </p>
+    
+                        <div class="rating">
+                            ⭐ 4.6
+                        </div>
+    
+                        <div class="price">
+                            Rs. 1200 / Visit
+                        </div>
+    
+                        <a href="provider.html" class="profile-btn">
+                            View Profile
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <!-- Provider 3 -->
+                <div class="provider-card" data-service="AC Repair">
+    
+                    <div class="provider-image ac">
+                        ❄️
+                    </div>
+    
+                    <div class="provider-info">
+    
+                        <h3>Hamza AC Services</h3>
+    
+                        <p class="service">
+                            AC Repair
+                        </p>
+    
+                        <p>
+                            📍 Karachi
+                        </p>
+    
+                        <p>
+                            Experience: 8 Years
+                        </p>
+    
+                        <div class="rating">
+                            ⭐ 4.9
+                        </div>
+    
+                        <div class="price">
+                            Rs. 2500 / Visit
+                        </div>
+    
+                        <a href="provider.html" class="profile-btn">
+                            View Profile
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <!-- Provider 4 -->
+                <div class="provider-card" data-service="Cleaning">
+    
+                    <div class="provider-image cleaning">
+                        🧹
+                    </div>
+    
+                    <div class="provider-info">
+    
+                        <h3>Usman Cleaning</h3>
+    
+                        <p class="service">
+                            Cleaning
+                        </p>
+    
+                        <p>
+                            📍 Karachi
+                        </p>
+    
+                        <p>
+                            Experience: 4 Years
+                        </p>
+    
+                        <div class="rating">
+                            ⭐ 4.7
+                        </div>
+    
+                        <div class="price">
+                            Rs. 1800 / Visit
+                        </div>
+    
+                        <a href="provider.html" class="profile-btn">
+                            View Profile
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <!-- Provider 5 -->
+                <div class="provider-card" data-service="Painting">
+    
+                    <div class="provider-image painting">
+                        🎨
+                    </div>
+    
+                    <div class="provider-info">
+    
+                        <h3>Bilal Painter</h3>
+    
+                        <p class="service">
+                            Painting
+                        </p>
+    
+                        <p>
+                            📍 Karachi
+                        </p>
+    
+                        <p>
+                            Experience: 6 Years
+                        </p>
+    
+                        <div class="rating">
+                            ⭐ 4.5
+                        </div>
+    
+                        <div class="price">
+                            Rs. 3000 / Visit
+                        </div>
+    
+                        <a href="provider.html" class="profile-btn">
+                            View Profile
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <!-- Provider 6 -->
+                <div class="provider-card" data-service="Mechanic">
+    
+                    <div class="provider-image mechanic">
+                        🚗
+                    </div>
+    
+                    <div class="provider-info">
+    
+                        <h3>Saad Auto Mechanic</h3>
+    
+                        <p class="service">
+                            Mechanic
+                        </p>
+    
+                        <p>
+                            📍 Karachi
+                        </p>
+    
+                        <p>
+                            Experience: 9 Years
+                        </p>
+    
+                        <div class="rating">
+                            ⭐ 4.8
+                        </div>
+    
+                        <div class="price">
+                            Rs. 2000 / Visit
+                        </div>
+    
+                        <a href="provider.html" class="profile-btn">
+                            View Profile
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+            </div>
+    
+        </section>
+    
+    
+        <!-- About -->
+        <section class="about" id="about">
+    
+            <h2>Why QuickServe?</h2>
+    
+            <p>
+                QuickServe makes it easy to find trusted local professionals,
+                book services and manage your bookings in one place.
+            </p>
+    
+        </section>
+    
+    
+        <!-- Footer -->
+        <footer>
+    
+            <h3>QuickServe</h3>
+    
+            <p>
+                © 2026 QuickServe. All rights reserved.
+            </p>
+    
+        </footer>
+        <!-- Provider Details Section -->
+        
+        <section class="provider-details" id="provider-details">
+        
+            <div class="provider-details-card">
+        
+                <!-- Provider Image -->
+                <div class="big-provider-image">
+                    ⚡
+                </div>
+        
+        
+                <!-- Provider Information -->
+        
+                <div class="provider-details-info">
+        
+                    <span class="available">
+                        ● Available
+                    </span>
+        
+                    <h1>Ahmed Electrician</h1>
+        
+                    <p class="provider-service">
+                        ⚡ Professional Electrician
+                    </p>
+        
+        
+                    <div class="details-list">
+        
+                        <p>
+                            📍 <strong>Location:</strong>
+                            Karachi
+                        </p>
+        
+                        <p>
+                            🧰 <strong>Experience:</strong>
+                            7 Years
+                        </p>
+        
+                        <p>
+                            💰 <strong>Price:</strong>
+                            Rs. 1500 / Visit
+                        </p>
+        
+                        <p>
+                            ⭐ <strong>Rating:</strong>
+                            4.8 / 5
+                        </p>
+        
+                    </div>
+        
+        
+                    <h2>About Provider</h2>
+        
+                    <p class="description">
+                        Ahmed is a professional electrician with 7 years
+                        of experience. He provides reliable electrical
+                        installation, repair and maintenance services.
+                    </p>
+        
+        
+                    <a href="#booking" class="book-btn">
+                        Book This Service
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+        <!-- Booking Section -->
+        
+        <section class="booking-section" id="booking">
+        
+            <div class="booking-container">
+        
+                <div class="booking-heading">
+                    <h2>Book Your Service</h2>
+        
+                    <p>
+                        Fill in the details below to request a service.
+                    </p>
+                </div>
+        
+        
+                <form class="booking-form">
+        
+                    <!-- Service -->
+        
+                    <div class="form-group">
+        
+                        <label for="service">
+                            Select Service
+                        </label>
+        
+                        <select id="service" required>
+        
+                            <option value="">
+                                Choose a service
+                            </option>
+        
+                            <option value="Electrician">
+                                Electrician
+                            </option>
+        
+                            <option value="Plumber">
+                                Plumber
+                            </option>
+        
+                            <option value="AC Repair">
+                                AC Repair
+                            </option>
+        
+                            <option value="Cleaning">
+                                Cleaning
+                            </option>
+        
+                            <option value="Painting">
+                                Painting
+                            </option>
+        
+                            <option value="Mechanic">
+                                Mechanic
+                            </option>
+        
+                        </select>
+        
+                    </div>
+        
+        
+                    <!-- Date -->
+        
+                    <div class="form-row">
+        
+                        <div class="form-group">
+        
+                            <label for="date">
+                                Date
+                            </label>
+        
+                            <input type="date" id="date" required>
+        
+                        </div>
+        
+        
+                        <!-- Time -->
+        
+                        <div class="form-group">
+        
+                            <label for="time">
+                                Time
+                            </label>
+        
+                            <input type="time" id="time" required>
+        
+                        </div>
+        
+                    </div>
+        
+        
+                    <!-- Location -->
+        
+                    <div class="form-group">
+        
+                        <label for="location">
+                            Service Location
+                        </label>
+        
+                        <input type="text" id="location" placeholder="Enter your complete address" required>
+        
+                    </div>
+        
+        
+                    <!-- Description -->
+        
+                    <div class="form-group">
+        
+                        <label for="description">
+                            Describe Your Problem
+                        </label>
+        
+                        <textarea id="description" rows="5" placeholder="Tell us what service you need..." required></textarea>
+        
+                    </div>
+        
+        
+                    <!-- Submit -->
+        
+                    <button type="submit" class="submit-booking-btn">
+                        Submit Booking
+                    </button>
+        
+                </form>
+        
+            </div>
+        
+        </section>
+
+        <!-- Login & Register Section -->
+        
+        <section class="auth-section" id="login">
+        
+            <div class="auth-container">
+        
+                <!-- Login -->
+        
+                <div class="auth-card">
+        
+                    <div class="auth-icon">
+                        🔐
+                    </div>
+        
+                    <h2>Welcome Back</h2>
+        
+                    <p class="auth-subtitle">
+                        Login to manage your bookings
+                    </p>
+        
+        
+                    <form>
+        
+                        <div class="form-group">
+        
+                            <label for="login-email">
+                                Email Address
+                            </label>
+        
+                            <input type="email" id="login-email" placeholder="Enter your email" required>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="login-password">
+                                Password
+                            </label>
+        
+                            <input type="password" id="login-password" placeholder="Enter your password" required>
+        
+                        </div>
+        
+        
+                        <button type="submit" class="auth-btn">
+                            Login
+                        </button>
+        
+                    </form>
+        
+                    <p class="switch-auth">
+                        Don't have an account?
+                        <a href="#register">Register</a>
+                    </p>
+        
+                </div>
+        
+        
+                <!-- Register -->
+        
+                <div class="auth-card" id="register">
+        
+                    <div class="auth-icon register-icon">
+                        👤
+                    </div>
+        
+                    <h2>Create Account</h2>
+        
+                    <p class="auth-subtitle">
+                        Join QuickServe today
+                    </p>
+        
+        
+                    <form>
+        
+                        <div class="form-group">
+        
+                            <label for="name">
+                                Full Name
+                            </label>
+        
+                            <input type="text" id="name" placeholder="Enter your name" required>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="register-email">
+                                Email Address
+                            </label>
+        
+                            <input type="email" id="register-email" placeholder="Enter your email" required>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="register-password">
+                                Password
+                            </label>
+        
+                            <input type="password" id="register-password" placeholder="Create a password" required>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="role">
+                                I am a
+                            </label>
+        
+                            <select id="role" required>
+        
+                                <option value="">
+                                    Select account type
+                                </option>
+        
+                                <option value="customer">
+                                    Customer
+                                </option>
+        
+                                <option value="provider">
+                                    Service Provider
+                                </option>
+        
+                            </select>
+        
+                        </div>
+        
+        
+                        <button type="submit" class="auth-btn">
+                            Create Account
+                        </button>
+        
+                    </form>
+        
+                    <p class="switch-auth">
+                        Already have an account?
+                        <a href="#login">Login</a>
+                    </p>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        <!-- Customer Dashboard -->
+        
+        <section class="dashboard-section" id="customer-dashboard">
+        
+            <div class="dashboard-container">
+        
+                <div class="dashboard-header">
+        
+                    <div>
+                        <p class="dashboard-label">Customer Dashboard</p>
+        
+                        <h2>My Bookings</h2>
+        
+                        <p>
+                            Track and manage your service requests.
+                        </p>
+                    </div>
+        
+                    <div class="user-box">
+                        👤
+                        <span>Ali Customer</span>
+                    </div>
+        
+                </div>
+        
+        
+                <!-- Booking 1 -->
+        
+                <div class="booking-card">
+        
+                    <div class="booking-top">
+        
+                        <div>
+                            <span class="booking-id">
+                                Booking ID: QS-1001
+                            </span>
+        
+                            <h3>AC Repair</h3>
+        
+                            <p>
+                                👨‍🔧 Hamza AC Services
+                            </p>
+                        </div>
+        
+                        <span class="status pending">
+                            Pending
+                        </span>
+        
+                    </div>
+        
+        
+                    <div class="booking-details">
+        
+                        <div>
+                            <strong>📅 Date</strong>
+                            <p>05 September 2026</p>
+                        </div>
+        
+                        <div>
+                            <strong>⏰ Time</strong>
+                            <p>04:00 PM</p>
+                        </div>
+        
+                        <div>
+                            <strong>📍 Location</strong>
+                            <p>Gulshan, Karachi</p>
+                        </div>
+        
+                    </div>
+        
+        
+                    <div class="booking-description">
+        
+                        <strong>Description:</strong>
+        
+                        <p>
+                            My AC is not cooling properly.
+                            Please check the compressor and gas.
+                        </p>
+        
+                    </div>
+        
+                </div>
+        
+        
+                <!-- Booking 2 -->
+        
+                <div class="booking-card">
+        
+                    <div class="booking-top">
+        
+                        <div>
+                            <span class="booking-id">
+                                Booking ID: QS-1002
+                            </span>
+        
+                            <h3>Plumbing</h3>
+        
+                            <p>
+                                👨‍🔧 Ali Plumber
+                            </p>
+                        </div>
+        
+                        <span class="status accepted">
+                            Accepted
+                        </span>
+        
+                    </div>
+        
+        
+                    <div class="booking-details">
+        
+                        <div>
+                            <strong>📅 Date</strong>
+                            <p>07 September 2026</p>
+                        </div>
+        
+                        <div>
+                            <strong>⏰ Time</strong>
+                            <p>02:00 PM</p>
+                        </div>
+        
+                        <div>
+                            <strong>📍 Location</strong>
+                            <p>North Nazimabad</p>
+                        </div>
+        
+                    </div>
+        
+        
+                    <div class="booking-description">
+        
+                        <strong>Description:</strong>
+        
+                        <p>
+                            Kitchen sink is leaking.
+                            Need a plumber to fix it.
+                        </p>
+        
+                    </div>
+        
+                </div>
+        
+        
+                <!-- Booking 3 -->
+        
+                <div class="booking-card">
+        
+                    <div class="booking-top">
+        
+                        <div>
+                            <span class="booking-id">
+                                Booking ID: QS-1003
+                            </span>
+        
+                            <h3>Electrician</h3>
+        
+                            <p>
+                                👨‍🔧 Ahmed Electrician
+                            </p>
+                        </div>
+        
+                        <span class="status completed">
+                            Completed
+                        </span>
+        
+                    </div>
+        
+        
+                    <div class="booking-details">
+        
+                        <div>
+                            <strong>📅 Date</strong>
+                            <p>01 September 2026</p>
+                        </div>
+        
+                        <div>
+                            <strong>⏰ Time</strong>
+                            <p>05:00 PM</p>
+                        </div>
+        
+                        <div>
+                            <strong>📍 Location</strong>
+                            <p>PECHS, Karachi</p>
+                        </div>
+        
+                    </div>
+        
+        
+                    <div class="booking-description">
+        
+                        <strong>Description:</strong>
+        
+                        <p>
+                            Main switch was not working.
+                            The problem has been fixed.
+                        </p>
+        
+                    </div>
+        
+        
+                    <!-- Review Button -->
+        
+                    <a href="#review" class="review-btn">
+                        ⭐ Leave a Review
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        <!-- Provider Dashboard -->
+        
+        <section class="provider-dashboard" id="provider-dashboard">
+        
+            <div class="provider-dashboard-container">
+        
+                <!-- Header -->
+        
+                <div class="provider-dashboard-header">
+        
+                    <div>
+                        <p class="dashboard-label">
+                            Provider Dashboard
+                        </p>
+        
+                        <h2>Incoming Bookings</h2>
+        
+                        <p>
+                            Manage your customer service requests.
+                        </p>
+                    </div>
+        
+                    <div class="provider-profile">
+                        ⚡ Ahmed Electrician
+                    </div>
+        
+                </div>
+        
+        
+                <!-- Booking Request -->
+        
+                <div class="request-card">
+        
+                    <div class="request-header">
+        
+                        <div>
+        
+                            <span class="booking-id">
+                                Booking ID: QS-1001
+                            </span>
+        
+                            <h3>AC Repair Request</h3>
+        
+                        </div>
+        
+                        <span class="status pending">
+                            Pending
+                        </span>
+        
+                    </div>
+        
+        
+                    <!-- Customer Information -->
+        
+                    <div class="customer-info">
+        
+                        <div class="info-box">
+        
+                            <strong>Customer</strong>
+        
+                            <p>
+                                👤 Ali Khan
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Service</strong>
+        
+                            <p>
+                                ❄️ AC Repair
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Date</strong>
+        
+                            <p>
+                                📅 05 September 2026
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Time</strong>
+        
+                            <p>
+                                ⏰ 04:00 PM
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Location</strong>
+        
+                            <p>
+                                📍 Gulshan, Karachi
+                            </p>
+        
+                        </div>
+        
+                    </div>
+        
+        
+                    <!-- Description -->
+        
+                    <div class="request-description">
+        
+                        <strong>Customer Description</strong>
+        
+                        <p>
+                            My AC is not cooling properly.
+                            Please check the compressor and gas.
+                        </p>
+        
+                    </div>
+        
+        
+                    <!-- Actions -->
+        
+                    <div class="request-actions">
+        
+                        <button class="accept-btn">
+                            ✓ Accept Booking
+                        </button>
+        
+                        <button class="reject-btn">
+                            ✕ Reject Booking
+                        </button>
+        
+                    </div>
+        
+                </div>
+        
+        
+                <!-- Second Booking -->
+        
+                <div class="request-card">
+        
+                    <div class="request-header">
+        
+                        <div>
+        
+                            <span class="booking-id">
+                                Booking ID: QS-1004
+                            </span>
+        
+                            <h3>Electrical Repair</h3>
+        
+                        </div>
+        
+                        <span class="status accepted">
+                            Accepted
+                        </span>
+        
+                    </div>
+        
+        
+                    <div class="customer-info">
+        
+                        <div class="info-box">
+        
+                            <strong>Customer</strong>
+        
+                            <p>
+                                👤 Sara Ahmed
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Service</strong>
+        
+                            <p>
+                                ⚡ Electrician
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Date</strong>
+        
+                            <p>
+                                📅 08 September 2026
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Time</strong>
+        
+                            <p>
+                                ⏰ 11:00 AM
+                            </p>
+        
+                        </div>
+        
+        
+                        <div class="info-box">
+        
+                            <strong>Location</strong>
+        
+                            <p>
+                                📍 DHA, Karachi
+                            </p>
+        
+                        </div>
+        
+                    </div>
+        
+        
+                    <div class="request-description">
+        
+                        <strong>Customer Description</strong>
+        
+                        <p>
+                            The main switch is making a strange sound.
+                            Please inspect it.
+                        </p>
+        
+                    </div>
+        
+        
+                    <!-- Work Buttons -->
+        
+                    <div class="request-actions">
+        
+                        <button class="progress-btn">
+                            ▶ Start Work
+                        </button>
+        
+                        <button class="complete-btn">
+                            ✓ Mark Completed
+                        </button>
+        
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        <!-- Review Section -->
+        
+        <section class="review-section" id="review">
+        
+            <div class="review-container">
+        
+                <div class="review-heading">
+        
+                    <span>⭐ Completed Service</span>
+        
+                    <h2>Rate Your Service</h2>
+        
+                    <p>
+                        Your feedback helps other customers
+                        choose the right service provider.
+                    </p>
+        
+                </div>
+        
+        
+                <div class="review-card">
+        
+                    <div class="review-provider">
+        
+                        <div class="review-avatar">
+                            ⚡
+                        </div>
+        
+                        <div>
+                            <h3>Ahmed Electrician</h3>
+        
+                            <p>
+                                Electrical Repair
+                            </p>
+        
+                            <small>
+                                Booking ID: QS-1003
+                            </small>
+                        </div>
+        
+                    </div>
+        
+        
+                    <form class="review-form">
+        
+                        <div class="rating-area">
+        
+                            <label>
+                                Your Rating
+                            </label>
+        
+                            <div class="stars">
+        
+                                <input type="radio" id="star5" name="rating" value="5">
+                                <label for="star5">★</label>
+        
+                                <input type="radio" id="star4" name="rating" value="4">
+                                <label for="star4">★</label>
+        
+                                <input type="radio" id="star3" name="rating" value="3">
+                                <label for="star3">★</label>
+        
+                                <input type="radio" id="star2" name="rating" value="2">
+                                <label for="star2">★</label>
+        
+                                <input type="radio" id="star1" name="rating" value="1">
+                                <label for="star1">★</label>
+        
+                            </div>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="review-text">
+                                Write Your Review
+                            </label>
+        
+                            <textarea id="review-text" rows="5" placeholder="Tell us about your experience..."
+                                required></textarea>
+        
+                        </div>
+        
+        
+                        <button type="submit" class="submit-review-btn">
+                            Submit Review
+                        </button>
+        
+                    </form>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+        <!-- Contact Section -->
+        
+        <section class="contact-section" id="contact">
+        
+            <div class="contact-container">
+        
+                <div class="contact-heading">
+                    <h2>Need Help?</h2>
+                    <p>
+                        Have a question? Contact the QuickServe team.
+                    </p>
+                </div>
+        
+                <div class="contact-content">
+        
+                    <!-- Contact Information -->
+        
+                    <div class="contact-info">
+        
+                        <h3>Contact QuickServe</h3>
+        
+                        <p>
+                            We are here to help you with your
+                            service booking.
+                        </p>
+        
+                        <div class="contact-item">
+                            📧
+                            <span>
+                                support@quickserve.com
+                            </span>
+                        </div>
+        
+                        <div class="contact-item">
+                            📞
+                            <span>
+                                +92 300 1234567
+                            </span>
+                        </div>
+        
+                        <div class="contact-item">
+                            📍
+                            <span>
+                                Karachi, Pakistan
+                            </span>
+                        </div>
+        
+                    </div>
+        
+        
+                    <!-- Contact Form -->
+        
+                    <form class="contact-form">
+        
+                        <div class="form-group">
+        
+                            <label for="contact-name">
+                                Your Name
+                            </label>
+        
+                            <input type="text" id="contact-name" placeholder="Enter your name" required>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="contact-email">
+                                Email
+                            </label>
+        
+                            <input type="email" id="contact-email" placeholder="Enter your email" required>
+        
+                        </div>
+        
+        
+                        <div class="form-group">
+        
+                            <label for="message">
+                                Message
+                            </label>
+        
+                            <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+        
+                        </div>
+        
+        
+                        <button type="submit" class="contact-btn">
+                            Send Message
+                        </button>
+        
+                    </form>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        <!-- How It Works -->
+        
+        <section class="how-section" id="how">
+        
+            <div class="section-heading">
+        
+                <h2>How QuickServe Works</h2>
+        
+                <p>
+                    Get your local service in just a few simple steps.
+                </p>
+        
+            </div>
+        
+        
+            <div class="steps-container">
+        
+                <div class="step-card">
+        
+                    <div class="step-number">
+                        1
+                    </div>
+        
+                    <div class="step-icon">
+                        🔍
+                    </div>
+        
+                    <h3>Find a Provider</h3>
+        
+                    <p>
+                        Browse local service providers and
+                        choose the right one for your needs.
+                    </p>
+        
+                </div>
+        
+        
+                <div class="step-card">
+        
+                    <div class="step-number">
+                        2
+                    </div>
+        
+                    <div class="step-icon">
+                        📝
+                    </div>
+        
+                    <h3>Book a Service</h3>
+        
+                    <p>
+                        Select your service, date, time,
+                        location and describe your problem.
+                    </p>
+        
+                </div>
+        
+        
+                <div class="step-card">
+        
+                    <div class="step-number">
+                        3
+                    </div>
+        
+                    <div class="step-icon">
+                        🤝
+                    </div>
+        
+                    <h3>Provider Accepts</h3>
+        
+                    <p>
+                        The service provider reviews your
+                        request and accepts the booking.
+                    </p>
+        
+                </div>
+        
+        
+                <div class="step-card">
+        
+                    <div class="step-number">
+                        4
+                    </div>
+        
+                    <div class="step-icon">
+                        ⭐
+                    </div>
+        
+                    <h3>Complete & Review</h3>
+        
+                    <p>
+                        Get your service completed and
+                        leave a rating for your provider.
+                    </p>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        
+        
+        <!-- FAQ Section -->
+        
+        <section class="faq-section" id="faq">
+        
+            <div class="section-heading">
+        
+                <h2>Frequently Asked Questions</h2>
+        
+                <p>
+                    Find answers to common questions.
+                </p>
+        
+            </div>
+        
+        
+            <div class="faq-container">
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        What is QuickServe?
+                    </summary>
+        
+                    <p>
+                        QuickServe is a service-booking platform
+                        that helps customers find local service
+                        providers easily.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        How can I book a service?
+                    </summary>
+        
+                    <p>
+                        Choose a provider, fill out the booking
+                        form and submit your service request.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        Can I track my booking?
+                    </summary>
+        
+                    <p>
+                        Yes. Customers can view their booking
+                        status from the customer dashboard.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        Can I review a provider?
+                    </summary>
+        
+                    <p>
+                        Yes. After a service is completed,
+                        customers can give a rating and review.
+                    </p>
+        
+                </details>
+        
+            </div>
+        
+        </section>
+
+        <!-- FAQ Section -->
+        
+        <section class="faq-section" id="faq">
+        
+            <div class="section-heading">
+        
+                <h2>Frequently Asked Questions</h2>
+        
+                <p>
+                    Find answers to common questions about QuickServe.
+                </p>
+        
+            </div>
+        
+        
+            <div class="faq-container">
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        What is QuickServe?
+                    </summary>
+        
+                    <p>
+                        QuickServe is a platform that connects
+                        customers with trusted local service providers.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        How can I book a service?
+                    </summary>
+        
+                    <p>
+                        Select a service provider, fill in the
+                        booking form and submit your request.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        How do I know my booking status?
+                    </summary>
+        
+                    <p>
+                        Customers can check their booking status
+                        from the Customer Dashboard.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        Can I review a service provider?
+                    </summary>
+        
+                    <p>
+                        Yes. After the service is completed,
+                        customers can give a rating and review.
+                    </p>
+        
+                </details>
+        
+        
+                <details class="faq-item">
+        
+                    <summary>
+                        Can I become a service provider?
+                    </summary>
+        
+                    <p>
+                        Yes. Select Service Provider while creating
+                        your account to join QuickServe.
+                    </p>
+        
+                </details>
+        
+            </div>
+        
+        </section>
+        <!-- Footer -->
+        
+        <footer>
+        
+            <div class="footer-content">
+        
+                <div class="footer-about">
+        
+                    <h3>QuickServe</h3>
+        
+                    <p>
+                        QuickServe connects customers with
+                        trusted local service providers.
+                    </p>
+        
+                </div>
+        
+        
+                <div class="footer-links">
+        
+                    <h4>Quick Links</h4>
+        
+                    <a href="#home">Home</a>
+        
+                    <a href="#services">Services</a>
+        
+                    <a href="#how">How It Works</a>
+        
+                    <a href="#faq">FAQ</a>
+        
+                    <a href="#contact">Contact</a>
+        
+                </div>
+        
+        
+                <div class="footer-links">
+        
+                    <h4>Services</h4>
+        
+                    <a href="#services">Electrician</a>
+        
+                    <a href="#services">Plumber</a>
+        
+                    <a href="#services">AC Repair</a>
+        
+                    <a href="#services">Cleaning</a>
+        
+                    <a href="#services">Painting</a>
+        
+                </div>
+        
+            </div>
+        
+        
+            <div class="footer-bottom">
+        
+                <p>
+                    © 2026 QuickServe. All rights reserved.
+                </p>
+        
+                <p>
+                    Built for Modern Web & App Development Hackathon
+                </p>
+        
+            </div>
+        
+        </footer>
+    
+    
+       
+    
+    </body>
+    
+    </html>
+
+</body>
+</html>
